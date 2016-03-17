@@ -1,0 +1,1 @@
+Libshr is a C language library of data structures implemented in shared memory with a goal of making inter-process communication and data sharing between processes much easier than conventional methods.  
